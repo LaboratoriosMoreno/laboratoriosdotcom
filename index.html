@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorios Moreno - Sitio Oficial</title>
+
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+          tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  primary: '#dd6028',
+                  secondary: '#da2f28',
+                  background: '#0a0a0a',
+                  text: '#f0f0f0'
+                },
+                fontFamily: {
+                  sans: ['Oswald for headlines (uppercase, condensed sans-serif), Inter for body text (clean sans-serif).', 'sans-serif']
+                }
+              }
+            }
+          }
+        </script>
+        <style>body { background-color: #0a0a0a; color: #f0f0f0; }</style>
+        
+</head>
+<body class="bg-background text-text font-sans antialiased">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:px-4 focus:py-2 focus:top-2 focus:left-2 bg-background border-2 border-primary rounded-none focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Saltar al contenido principal</a>
+
+  <header class="sticky top-0 z-40 w-full flex justify-between items-center h-24 px-4 sm:px-6 lg:px-8 bg-background/80 backdrop-blur-md border-b-2 border-primary">
+    <div class="h-full py-3">
+      <a href="#" aria-label="Página de inicio de Laboratorios Moreno">
+        <img class="h-full w-auto" src="Logo.jpg" alt="Logo de Laboratorios Moreno">
+      </a>
+    </div>
+    <div class="flex items-center">
+      <nav class="hidden md:flex md:items-center md:space-x-8">
+        <a href="#musica" class="font-bold uppercase tracking-wider hover:opacity-80 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Música</a>
+        <a href="#tour" class="font-bold uppercase tracking-wider hover:opacity-80 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Tour</a>
+        <a href="#media" class="font-bold uppercase tracking-wider hover:opacity-80 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Media</a>
+        <a href="#footer" class="font-bold uppercase tracking-wider hover:opacity-80 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Contacto</a>
+      </nav>
+      <div class="md:hidden">
+        <details class="relative">
+          <summary class="list-none cursor-pointer p-2 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">
+            <svg class="w-6 h-6" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            <span class="sr-only">Abrir menú de navegación</span>
+          </summary>
+          <nav class="absolute top-full right-0 mt-2 w-48 bg-background border border-secondary/50 shadow-lg py-2">
+            <a href="#musica" class="block px-4 py-2 text-sm uppercase hover:bg-secondary/10">Música</a>
+            <a href="#tour" class="block px-4 py-2 text-sm uppercase hover:bg-secondary/10">Tour</a>
+            <a href="#media" class="block px-4 py-2 text-sm uppercase hover:bg-secondary/10">Media</a>
+            <a href="#footer" class="block px-4 py-2 text-sm uppercase hover:bg-secondary/10">Contacto</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="foto_banda.jpg" alt="Foto de la banda Laboratorios Moreno en el escenario" class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-background/75"></div>
+      </div>
+      <div class="relative z-10 px-4">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-wide">Laboratorios Moreno</h1>
+        <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-text/80">Música cruda. Energía directa. Sin rodeos.</p>
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#musica" class="bg-primary text-background font-bold uppercase py-3 px-6 tracking-wider hover:opacity-80 transition-opacity duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-primary">Escuchar Ahora</a>
+          <a href="#tour" class="border-2 border-secondary text-secondary font-bold uppercase py-3 px-6 tracking-wider hover:bg-secondary hover:text-background transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Ver Fechas</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="musica" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <h2 class="text-4xl md:text-5xl font-bold uppercase tracking-wide">Música</h2>
+          <p class="mt-4 max-w-2xl mx-auto text-lg text-text/70">Disponible en todas las plataformas digitales.</p>
+        </div>
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-3xl mx-auto">
+          <a href="#" class="block p-8 text-center border-2 border-secondary hover:bg-secondary/10 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">
+            <h3 class="text-2xl font-bold uppercase tracking-wide">Spotify</h3>
+            <p class="mt-2 text-sm text-text/60">Escucha nuestro catálogo completo.</p>
+          </a>
+          <a href="#" class="block p-8 text-center border-2 border-secondary hover:bg-secondary/10 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">
+            <h3 class="text-2xl font-bold uppercase tracking-wide">Bandcamp</h3>
+            <p class="mt-2 text-sm text-text/60">Apoya a la banda y compra nuestra música.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tour" class="py-20 sm:py-28 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <h2 class="text-4xl md:text-5xl font-bold uppercase tracking-wide">Tour</h2>
+          <p class="mt-4 max-w-2xl mx-auto text-lg text-text/70">Nos vemos en tu ciudad.</p>
+        </div>
+        <div class="mt-12 max-w-4xl mx-auto">
+          <div class="flex flex-col sm:flex-row items-center justify-between py-6 border-b-2 border-secondary">
+            <div class="flex-1 text-center sm:text-left mb-4 sm:mb-0">
+              <p class="font-bold text-lg uppercase tracking-wide">24 OCT 2024 - Madrid, ES</p>
+              <p class="text-sm text-text/70">Sala El Sol</p>
+            </div>
+            <a href="#" class="border-2 border-secondary text-secondary font-bold uppercase py-2 px-6 tracking-wider text-sm hover:bg-secondary hover:text-background transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Entradas</a>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center justify-between py-6 border-b-2 border-secondary">
+            <div class="flex-1 text-center sm:text-left mb-4 sm:mb-0">
+              <p class="font-bold text-lg uppercase tracking-wide">02 NOV 2024 - Barcelona, ES</p>
+              <p class="text-sm text-text/70">Razzmatazz 2</p>
+            </div>
+            <a href="#" class="border-2 border-secondary text-secondary font-bold uppercase py-2 px-6 tracking-wider text-sm hover:bg-secondary hover:text-background transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-secondary">Entradas</a>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center justify-between py-6 border-b-2 border-secondary">
+            <div class="flex-1 text-center sm:text-left mb-4 sm:mb-0">
+              <p class="font-bold text-lg uppercase tracking-wide">15 NOV 2024 - Valencia, ES</p>
+              <p class="text-sm text-text/70">Sala 16 Toneladas</p>
+            </div>
+            <span class="inline-block border-2 border-text/50 text-text/50 font-bold uppercase py-2 px-6 tracking-wider text-sm cursor-not-allowed">Agotado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <h2 class="text-4xl md:text-5xl font-bold uppercase tracking-wide">Media</h2>
+          <p class="mt-4 max-w-2xl mx-auto text-lg text-text/70">Una mirada a nuestro caos.</p>
+        </div>
+        <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <img src="https://placehold.co/600x600?text=Live+Shot+1" alt="Foto de la banda en vivo 1" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Live+Shot+2" alt="Foto de la banda en vivo 2" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Backstage+1" alt="Foto de la banda en backstage 1" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Crowd+Photo" alt="Foto del público en un concierto" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Live+Shot+3" alt="Foto de la banda en vivo 3" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Portrait" alt="Retrato de la banda" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Live+Shot+4" alt="Foto de la banda en vivo 4" class="aspect-square w-full h-auto object-cover">
+          <img src="https://placehold.co/600x600?text=Merch" alt="Foto del merchandising de la banda" class="aspect-square w-full h-auto object-cover">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="bg-background border-t-2 border-primary py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="flex justify-center space-x-6">
+        <a href="#" class="text-sm uppercase hover:opacity-80">Instagram</a>
+        <a href="#" class="text-sm uppercase hover:opacity-80">TikTok</a>
+        <a href="#" class="text-sm uppercase hover:opacity-80">Twitter</a>
+      </div>
+      <p class="mt-8 text-sm text-text/70">Contacto & Management:</p>
+      <a href="mailto:management@laboratoriosmoreno.placeholder" class="mt-1 text-secondary hover:underline">management@laboratoriosmoreno.placeholder</a>
+      <p class="mt-8 text-xs text-text/50">&copy; 2024 Laboratorios Moreno. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
